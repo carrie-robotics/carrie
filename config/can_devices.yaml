@@ -1,0 +1,52 @@
+# Carrie CAN device registry.
+#
+# Every device that will ever sit on a Carrie CAN bus gets an entry here
+# before it is plugged in. The ID plan and the reasons behind it are in
+# docs/can-ids.md. Keep the two files in step.
+#
+# IDs are decimal. RobStride motors accept CAN IDs 0 to 127.
+
+buses:
+  can0:
+    interface: socketcan
+    bitrate: 1000000
+    adapter: UTC-T01 (PCAN-USB compatible, peak_usb driver)
+    # ponytail: one bus, shared with the reBot arm at other times. Add a
+    # second bus entry here if the arm and base ever get separate adapters.
+
+# IDs the PC side uses as its own address. Both are above 127, so they can
+# never equal a motor ID.
+host_ids:
+  robstride_dynamics_sdk: 255   # 0xFF, RobstrideBus.host_id
+  seeed_rebot_arm: 253          # 0xFD, feedback_id in Seeed's rebotarm_rs.yaml
+
+# IDs no Carrie device may use.
+forbidden_ids:
+  - {ids: [0], reason: "not addressable by the RobStride SDK (it requires ID > 0)"}
+  - {range: [1, 15], reason: "reBot arm: 1 to 7 in use, 8 to 15 held for it"}
+  - {range: [16, 31], reason: "guard band: Damiao reBot arm feedback IDs 17 to 23"}
+  - {ids: [127], reason: "RobStride factory default; a new motor shows up here"}
+
+# Carrie's own ranges. Only `drive` has devices today.
+reserved_ranges:
+  drive: [32, 39]
+  lift_torso: [40, 49]      # RESERVED, no devices defined yet
+  other_joints: [50, 79]    # RESERVED, no devices defined yet
+  unassigned: [80, 126]     # RESERVED, do not use without updating the doc
+
+devices:
+  - name: drive_left
+    can_id: 32              # 0x20
+    model: rs-02            # RobStride RS02, SDK model string
+    bus: can0
+    role: left drive wheel
+    status: planned         # one RS02 is on the bench at ID 127, not yet renumbered
+
+  - name: drive_right
+    can_id: 33              # 0x21
+    model: rs-02
+    bus: can0
+    role: right drive wheel
+    status: planned
+
+  # Add lift, torso and other joint motors here, inside their reserved range.
