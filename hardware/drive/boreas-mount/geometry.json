@@ -1,0 +1,483 @@
+{
+ "readings_not_yet_his": [
+  "10c"
+ ],
+ "plate_screw": "M6",
+ "insert_bore": 8.0,
+ "steepest_overhang_deg": 45,
+ "faces_needing_support": 0,
+ "m3": {
+  "pcd": 73.0,
+  "left_angles": [
+   -76.0,
+   -36.0,
+   44.0,
+   84.0,
+   -116.0,
+   -236.0
+  ],
+  "right_angles": [
+   -76.0,
+   -36.0,
+   44.0,
+   84.0,
+   -116.0,
+   -236.0
+  ],
+  "cap_hole": 67.0
+ },
+ "cable_exit": {
+  "pick": "C",
+  "tilt_deg": 4.0,
+  "clock_deg": -82.1,
+  "window_tall": 26.0,
+  "window_out": 49.0,
+  "notch_far": 8.0,
+  "notch_bay": 15.0,
+  "bend_max": 7.75,
+  "wire_t_est": 4.0,
+  "head_pocket": [
+   7.2,
+   3.0
+  ],
+  "driver_d": 8.0,
+  "screws_behind_rail_deg": [
+   -76.0,
+   -116.0
+  ],
+  "sliver_mm2": 0.008
+ },
+ "coupon": {
+  "thickness": 3.0,
+  "post_hole": 7.6,
+  "edge_from_post_line": 15.0,
+  "edge_first_print": 12.5,
+  "ring_t": 2.4,
+  "ring_od": 88.0,
+  "head_hole": 7.2,
+  "notch_w": 22.0,
+  "notch_r": 37.5,
+  "rim_screws": [
+   86.1,
+   -73.9,
+   -113.9
+  ],
+  "socket_angles": [
+   86.1,
+   -93.9
+  ],
+  "socket_across": [
+   -5.7,
+   10.0
+  ],
+  "socket_r": 36.2,
+  "socket_z": [
+   3.0,
+   8.2
+  ],
+  "screw_head": [
+   5.6,
+   2.4
+  ],
+  "plug_l": 3.05,
+  "plug_l_guess": 16.0,
+  "last": {
+   "steps": [
+    [
+     -72.0,
+     -64.0,
+     10
+    ],
+    [
+     -64.0,
+     -56.0,
+     11
+    ],
+    [
+     -56.0,
+     -48.0,
+     12
+    ],
+    [
+     -48.0,
+     -40.0,
+     13
+    ],
+    [
+     -40.0,
+     -32.0,
+     14
+    ],
+    [
+     -32.0,
+     -24.0,
+     15
+    ],
+    [
+     -24.0,
+     -16.0,
+     16
+    ],
+    [
+     -16.0,
+     -8.0,
+     17
+    ],
+    [
+     -8.0,
+     0.0,
+     18
+    ],
+    [
+     0.0,
+     8.0,
+     18
+    ],
+    [
+     8.0,
+     16.0,
+     17
+    ],
+    [
+     16.0,
+     24.0,
+     16
+    ],
+    [
+     24.0,
+     32.0,
+     15
+    ],
+    [
+     32.0,
+     40.0,
+     14
+    ],
+    [
+     40.0,
+     48.0,
+     13
+    ],
+    [
+     48.0,
+     56.0,
+     12
+    ],
+    [
+     56.0,
+     64.0,
+     11
+    ],
+    [
+     64.0,
+     72.0,
+     10
+    ]
+   ],
+   "pitch": 8.0,
+   "lip_t": 1.0,
+   "lip_back": 2.0,
+   "bar_in": 10.0,
+   "label_up": 0.6,
+   "labels": [
+    [
+     "10",
+     -71.29,
+     -64.71,
+     2.9,
+     7.4
+    ],
+    [
+     "11",
+     -63.24,
+     -56.76,
+     3.98,
+     8.32
+    ],
+    [
+     "12",
+     -55.19,
+     -48.81,
+     4.94,
+     9.36
+    ],
+    [
+     "13",
+     -47.21,
+     -40.79,
+     5.9,
+     10.4
+    ],
+    [
+     "14",
+     -39.3,
+     -32.7,
+     6.98,
+     11.32
+    ],
+    [
+     "15",
+     -31.24,
+     -24.76,
+     7.94,
+     12.36
+    ],
+    [
+     "16",
+     -23.28,
+     -16.72,
+     8.9,
+     13.4
+    ],
+    [
+     "17",
+     -15.21,
+     -8.79,
+     9.98,
+     14.32
+    ],
+    [
+     "17",
+     8.79,
+     15.21,
+     9.98,
+     14.32
+    ],
+    [
+     "16",
+     16.72,
+     23.28,
+     8.9,
+     13.4
+    ],
+    [
+     "15",
+     24.76,
+     31.24,
+     7.94,
+     12.36
+    ],
+    [
+     "14",
+     32.7,
+     39.3,
+     6.98,
+     11.32
+    ],
+    [
+     "13",
+     40.79,
+     47.21,
+     5.9,
+     10.4
+    ],
+    [
+     "12",
+     48.81,
+     55.19,
+     4.94,
+     9.36
+    ],
+    [
+     "11",
+     56.76,
+     63.24,
+     3.98,
+     8.32
+    ],
+    [
+     "10",
+     64.71,
+     71.29,
+     2.9,
+     7.4
+    ],
+    [
+     "18",
+     -3.26,
+     3.26,
+     10.9,
+     15.4
+    ],
+    [
+     "A",
+     61.64,
+     66.36,
+     -7.7,
+     -2.7
+    ],
+    [
+     "B",
+     -65.85,
+     -62.15,
+     -7.7,
+     -2.7
+    ],
+    [
+     "STEPS TO THE WHEEL",
+     -26.04,
+     26.04,
+     -7.0,
+     -3.4
+    ],
+    [
+     "MM FROM THE POST LINE",
+     -30.47,
+     30.47,
+     -0.2,
+     3.4
+    ]
+   ]
+  }
+ },
+ "mount_clear_of_neighbours": true,
+ "parts": {
+  "motor-mount-left": {
+   "what": "Motor mount, left wheel",
+   "size": [
+    160.0,
+    80.0
+   ],
+   "height": 32.4,
+   "volume_cm3": 216.25,
+   "lies": "panel's outer face on the bed, towers up",
+   "built_on": {
+    "1a": {
+     "value": 139.3,
+     "status": "his"
+    },
+    "1b": {
+     "value": "M6",
+     "status": "his"
+    },
+    "2": {
+     "value": 50.0,
+     "status": "his"
+    },
+    "3a": {
+     "value": 55.0,
+     "status": "his"
+    },
+    "4a": {
+     "value": 17.4,
+     "status": "his"
+    },
+    "4b": {
+     "value": 7.0,
+     "status": "his"
+    },
+    "5a": {
+     "value": 325.0,
+     "status": "his"
+    },
+    "7a": {
+     "value": 190.0,
+     "status": "his"
+    },
+    "10c": {
+     "value": 158.5,
+     "status": "ask"
+    }
+   }
+  },
+  "motor-mount-right": {
+   "what": "Motor mount, right wheel",
+   "size": [
+    160.0,
+    80.0
+   ],
+   "height": 32.4,
+   "volume_cm3": 216.25,
+   "lies": "panel's outer face on the bed, towers up",
+   "built_on": {
+    "1a": {
+     "value": 139.3,
+     "status": "his"
+    },
+    "1b": {
+     "value": "M6",
+     "status": "his"
+    },
+    "2": {
+     "value": 50.0,
+     "status": "his"
+    },
+    "3a": {
+     "value": 55.0,
+     "status": "his"
+    },
+    "4a": {
+     "value": 17.4,
+     "status": "his"
+    },
+    "4b": {
+     "value": 7.0,
+     "status": "his"
+    },
+    "5a": {
+     "value": 325.0,
+     "status": "his"
+    },
+    "7a": {
+     "value": 190.0,
+     "status": "his"
+    },
+    "10c": {
+     "value": 158.5,
+     "status": "ask"
+    }
+   }
+  },
+  "coupon-posts-2": {
+   "what": "Second fit coupon for the posts: the tab's edge",
+   "size": [
+    126.0,
+    25.0
+   ],
+   "height": 3.0,
+   "volume_cm3": 9.18,
+   "lies": "flat, either face up",
+   "built_on": {
+    "4b": {
+     "value": 7.0,
+     "status": "his"
+    },
+    "5a": {
+     "value": 325.0,
+     "status": "his"
+    }
+   }
+  },
+  "coupon-motor-2": {
+   "what": "Second fit coupon for the motor's rear rim",
+   "size": [
+    88.0,
+    88.0
+   ],
+   "height": 2.4,
+   "volume_cm3": 5.34,
+   "lies": "flat, either face up",
+   "built_on": {}
+  },
+  "coupon-posts-3": {
+   "what": "Last fit coupon for the posts: a stepped, labelled edge that reads the tab's outer edge",
+   "size": [
+    144.0,
+    28.0
+   ],
+   "height": 3.6,
+   "volume_cm3": 9.78,
+   "lies": "flat, lettering up",
+   "built_on": {
+    "4b": {
+     "value": 7.0,
+     "status": "his"
+    },
+    "5a": {
+     "value": 325.0,
+     "status": "his"
+    }
+   }
+  }
+ }
+}

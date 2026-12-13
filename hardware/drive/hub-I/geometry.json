@@ -1,0 +1,615 @@
+{
+ "parameters": {
+  "BODY_D": 78.5,
+  "BODY_L": 28.0,
+  "M4_THREAD_DEPTH": 4.0,
+  "DOWEL_HOLE_D": 4.0,
+  "LAND_OUTER_D": 43.0,
+  "LAND_BELOW_BOSS": 0.5,
+  "JX_RIM_D": 98.0,
+  "JX_GROOVE_W": 23.8,
+  "JX_GROOVE_DEPTH": 3.7,
+  "JX_TIRE_W": 37.7,
+  "JX_TIRE_OD": 132.0,
+  "HB_TIRE_OD": 158.5,
+  "HB_SEAT_W": 37.5,
+  "HB_LIP_H": 5.0,
+  "HB_HOLE_D": 115.0,
+  "HB_CROWN": 4.0,
+  "HB_INNER_D": 114.0,
+  "HB_TIRE_W": 46.5,
+  "G_SEAT_D": 118.0,
+  "G_SEAT_W": 37.0,
+  "G_TIRE_W": 46.0,
+  "G_TIRE_OD": 170.0,
+  "SEAT_HOOP_D": [
+   113.0,
+   114.0,
+   115.0,
+   116.0
+  ],
+  "SEAT_HOOP_WALL": 3.0,
+  "SEAT_HOOP_H": 12.0,
+  "SEAT_HOOP_LEAD": 1.0,
+  "SEAT_TAB": [
+   24.0,
+   13.0,
+   2.0
+  ],
+  "TREAD_T": 7.1,
+  "TREAD_W": 38.1,
+  "CSK_D": 9.0,
+  "CSK_ANGLE": 90.0,
+  "BOSS_D": 30.0,
+  "BOSS_H": 4.0,
+  "M4_PCD": 24.0,
+  "PANEL_T": 3.2,
+  "RUN_GAP": 2.0,
+  "BORE_D": 82.5,
+  "PLATE_T": 6.35,
+  "SPACER_D": 36.0,
+  "SPACER_T": {
+   "F": 9.53,
+   "G": 14.3,
+   "H": 9.53,
+   "I": 14.3
+  },
+  "COLLAR_ID": 46.0,
+  "COLLAR_FACE_GAP": 1.5,
+  "COLLAR_PCD": 64.0,
+  "INBOARD_GAP_MIN": 2.0,
+  "CLAMP_PCD": 100.0,
+  "N_CLAMP": 6,
+  "RING_I_T": 6.35,
+  "RIB_I": 10.0,
+  "FLANGE_I": 4.0,
+  "CLAMP_SQUEEZE_I": 0.5,
+  "SHOULDER_CLEAR_I": 0.75,
+  "RING_I_LEAD": 1.0,
+  "WHEEL_D_H": 150.0,
+  "FLANGE_F": 6.950000000000001,
+  "LIP_G": 3.0,
+  "SLEEVE_T": 4.0,
+  "BAND_T": 5.0,
+  "FLOOR_T": 4.0,
+  "RIB_T": 5.0,
+  "N_RIB": 8,
+  "PLATE_D": {
+   "F": 98.0,
+   "G": 124.0,
+   "H": 98.0,
+   "I": 122.0
+  },
+  "RIM_OD_H": 135.8,
+  "M4_CLEAR": 4.3,
+  "NUT4_AF": 7.2,
+  "NUT4_H": 3.2,
+  "MARK_DEPTH": 0.6,
+  "LAYER": 0.2,
+  "WASHER4": 0.8,
+  "HEAD4": 4.0,
+  "LENGTH": {
+   "F": 30.75,
+   "G": 41.0,
+   "H": 38.1,
+   "I": 37.0
+  },
+  "SEAT_R": {
+   "F": 45.3,
+   "G": 59.0,
+   "H": 67.9,
+   "I": 57.0
+  },
+  "WHEEL_D": {
+   "F": 132.0,
+   "G": 170.0,
+   "H": 150.0,
+   "I": 158.5
+  },
+  "WALL_I": 15.75,
+  "SHOULDER_R_I": 62.0
+ },
+ "parts": {
+  "plate-98": {
+   "what": "Flat plate, 98 mm, for F and H",
+   "prints": "flat, either face down",
+   "diameter": 98.0,
+   "height": 6.35,
+   "volume_cm3": 46.6
+  },
+  "plate-124": {
+   "what": "Flat plate, 124 mm, for G",
+   "prints": "flat, either face down",
+   "diameter": 124.0,
+   "height": 6.35,
+   "volume_cm3": 75.3
+  },
+  "spacer-9.5": {
+   "what": "Boss spacer, 9.53 mm, for F and H",
+   "prints": "flat, either face down",
+   "diameter": 36.0,
+   "height": 9.53,
+   "volume_cm3": 8.5
+  },
+  "spacer-14.3": {
+   "what": "Boss spacer, 14.3 mm, for G",
+   "prints": "flat, either face down",
+   "diameter": 36.0,
+   "height": 14.3,
+   "volume_cm3": 12.8
+  },
+  "hub-F-cylinder": {
+   "what": "Cylinder F, grooved rim for the Jiangxin 5.5x2Z tire",
+   "prints": "outboard end down, collar on the bed, nut traps and letter up",
+   "diameter": 98.0,
+   "height": 30.75,
+   "volume_cm3": 81.5
+  },
+  "hub-G-cylinder": {
+   "what": "Cylinder G, rim for the 6.5 in hoverboard tire",
+   "prints": "outboard end down, collar on the bed, pockets, nut traps and letter up",
+   "diameter": 124.0,
+   "height": 41.0,
+   "volume_cm3": 203.2
+  },
+  "hub-H-rim": {
+   "what": "Rim H, for the bought tread strip",
+   "prints": "outboard end down, collar on the bed, pockets, nut traps and letter up",
+   "diameter": 135.8,
+   "height": 38.1,
+   "volume_cm3": 209.9
+  },
+  "fit-ring-F": {
+   "what": "Fit ring F: the bore, the groove floor and the groove width",
+   "prints": "standing on one end",
+   "diameter": 90.6,
+   "height": 23.8,
+   "volume_cm3": 26.2
+  },
+  "fit-hoop-G": {
+   "what": "Fit hoop G: the seat diameter",
+   "prints": "standing on one end",
+   "diameter": 118.0,
+   "height": 12.0,
+   "volume_cm3": 13.0
+  },
+  "plate-I-clamp": {
+   "what": "Flat plate, 122 mm, with the six clamp holes, for I",
+   "prints": "flat, either face down",
+   "diameter": 122.0,
+   "height": 6.35,
+   "volume_cm3": 72.9
+  },
+  "ring-I-inboard": {
+   "what": "Inboard flat ring, 122 mm, six countersinks, for I",
+   "prints": "flat, countersunk face up",
+   "diameter": 122.0,
+   "height": 6.35,
+   "volume_cm3": 39.4
+  },
+  "hub-I-ring": {
+   "what": "Ring I, the clamp ring for the 6.5 in hoverboard tire",
+   "prints": "outboard end down, pockets, bolt passages and letter up",
+   "diameter": 114.0,
+   "height": 37.0,
+   "volume_cm3": 121.8
+  },
+  "seat-hoop-113": {
+   "what": "Seat test hoop, 113 mm outside",
+   "prints": "standing on the bed, size tab down, lead-in edge up",
+   "diameter": 113.0,
+   "height": 12.0,
+   "volume_cm3": 12.8
+  },
+  "seat-hoop-114": {
+   "what": "Seat test hoop, 114 mm outside",
+   "prints": "standing on the bed, size tab down, lead-in edge up",
+   "diameter": 114.0,
+   "height": 12.0,
+   "volume_cm3": 13.0
+  },
+  "seat-hoop-115": {
+   "what": "Seat test hoop, 115 mm outside",
+   "prints": "standing on the bed, size tab down, lead-in edge up",
+   "diameter": 115.0,
+   "height": 12.0,
+   "volume_cm3": 13.1
+  },
+  "seat-hoop-116": {
+   "what": "Seat test hoop, 116 mm outside",
+   "prints": "standing on the bed, size tab down, lead-in edge up",
+   "diameter": 116.0,
+   "height": 12.0,
+   "volume_cm3": 13.2
+  }
+ },
+ "z_act": {
+  "F": {
+   "spacer": [
+    4.0,
+    13.53
+   ],
+   "plate": [
+    13.53,
+    19.88
+   ],
+   "cylinder": [
+    -17.22,
+    13.53
+   ],
+   "tire": [
+    -17.220000000000002,
+    20.48
+   ],
+   "tire_centre": 1.63,
+   "outermost": 24.68,
+   "running_clearance": 2.0,
+   "wall": 4.05,
+   "wheel_d": 132.0,
+   "plate_d": 98.0,
+   "seat_d": 90.6,
+   "panel_gap": 10.78,
+   "over_the_body": 17.22,
+   "collar": [
+    1.5,
+    13.53
+   ]
+  },
+  "G": {
+   "spacer": [
+    4.0,
+    18.3
+   ],
+   "plate": [
+    18.3,
+    24.65
+   ],
+   "cylinder": [
+    -22.7,
+    18.3
+   ],
+   "tire": [
+    -23.2,
+    22.8
+   ],
+   "tire_centre": -0.2,
+   "outermost": 29.45,
+   "running_clearance": 2.0,
+   "wall": 17.75,
+   "wheel_d": 170.0,
+   "plate_d": 124.0,
+   "seat_d": 118.0,
+   "panel_gap": 4.8,
+   "over_the_body": 22.7,
+   "collar": [
+    1.5,
+    18.3
+   ]
+  },
+  "H": {
+   "spacer": [
+    4.0,
+    13.53
+   ],
+   "plate": [
+    13.53,
+    19.88
+   ],
+   "cylinder": [
+    -24.57,
+    13.53
+   ],
+   "tire": [
+    -24.57,
+    13.53
+   ],
+   "tire_centre": -5.52,
+   "outermost": 24.68,
+   "running_clearance": 2.0,
+   "wall": 26.65,
+   "wheel_d": 150.0,
+   "plate_d": 98.0,
+   "seat_d": 135.8,
+   "panel_gap": 3.43,
+   "over_the_body": 24.57,
+   "collar": [
+    1.5,
+    13.53
+   ]
+  },
+  "I": {
+   "spacer": [
+    4.0,
+    18.3
+   ],
+   "plate": [
+    18.3,
+    24.65
+   ],
+   "cylinder": [
+    -18.7,
+    18.3
+   ],
+   "tire": [
+    -23.45,
+    23.05
+   ],
+   "tire_centre": -0.2,
+   "outermost": 29.95,
+   "running_clearance": 2.0,
+   "wall": 15.75,
+   "wheel_d": 158.5,
+   "plate_d": 122.0,
+   "seat_d": 114.0,
+   "panel_gap": 2.95,
+   "over_the_body": 18.7,
+   "lip_w": 37.5,
+   "lip_h": 5.0,
+   "squeeze": 0.5,
+   "shoulder_d": 124.0,
+   "shoulder_d_by_his_hole": 125.0,
+   "shoulder_clear": 1.0,
+   "lip_held": 4.0,
+   "tire_w": 46.5,
+   "tire_past_plate_face": -1.6,
+   "inboard_ring": [
+    -25.049999999999997,
+    -18.7
+   ]
+  }
+ },
+ "screws": {
+  "F": {
+   "into_the_output": {
+    "size": "M4",
+    "length": 20,
+    "thread_engaged": 3.32
+   },
+   "into_the_collar": {
+    "size": "M4",
+    "length": 16,
+    "trap_depth": 6.4,
+    "collar_under_the_nut": 5.63,
+    "tip_short_of_the_collar_face": 3.18
+   }
+  },
+  "G": {
+   "into_the_output": {
+    "size": "M4",
+    "length": 25,
+    "thread_engaged": 3.55
+   },
+   "into_the_collar": {
+    "size": "M4",
+    "length": 20,
+    "trap_depth": 7.2,
+    "collar_under_the_nut": 9.6,
+    "tip_short_of_the_collar_face": 3.95
+   }
+  },
+  "H": {
+   "into_the_output": {
+    "size": "M4",
+    "length": 20,
+    "thread_engaged": 3.32
+   },
+   "into_the_collar": {
+    "size": "M4",
+    "length": 16,
+    "trap_depth": 6.4,
+    "collar_under_the_nut": 5.63,
+    "tip_short_of_the_collar_face": 3.18
+   }
+  },
+  "I": {
+   "into_the_output": {
+    "size": "M4",
+    "length": 25,
+    "thread_engaged": 3.55
+   },
+   "clamp": {
+    "size": "M4 flat head, ISO 10642",
+    "count": 6,
+    "length": 55,
+    "stack": 49.7,
+    "circle": 100.0,
+    "past_the_nut": 1.3,
+    "countersink": 9.0,
+    "nuts": "outboard, on the plate, with washers"
+   }
+  }
+ },
+ "tire_profile": {
+  "F": [
+   [
+    45.3,
+    -10.27
+   ],
+   [
+    45.3,
+    13.53
+   ],
+   [
+    49.0,
+    13.53
+   ],
+   [
+    49.0,
+    20.48
+   ],
+   [
+    61.0,
+    20.48
+   ],
+   [
+    66.0,
+    15.48
+   ],
+   [
+    66.0,
+    -12.22
+   ],
+   [
+    61.0,
+    -17.22
+   ],
+   [
+    49.0,
+    -17.22
+   ],
+   [
+    49.0,
+    -10.27
+   ]
+  ],
+  "G": [
+   [
+    59.0,
+    -18.7
+   ],
+   [
+    59.0,
+    18.3
+   ],
+   [
+    62.0,
+    18.3
+   ],
+   [
+    64.0,
+    22.8
+   ],
+   [
+    80.0,
+    22.8
+   ],
+   [
+    85.0,
+    17.8
+   ],
+   [
+    85.0,
+    -18.2
+   ],
+   [
+    80.0,
+    -23.2
+   ],
+   [
+    64.0,
+    -23.2
+   ],
+   [
+    62.0,
+    -21.7
+   ],
+   [
+    59.0,
+    -18.7
+   ]
+  ],
+  "H": [
+   [
+    67.9,
+    -24.57
+   ],
+   [
+    67.9,
+    13.53
+   ],
+   [
+    75.0,
+    13.53
+   ],
+   [
+    75.0,
+    -24.57
+   ]
+  ],
+  "I": [
+   [
+    57.0,
+    -18.7
+   ],
+   [
+    57.0,
+    18.3
+   ],
+   [
+    62.0,
+    18.3
+   ],
+   [
+    62.0,
+    23.05
+   ],
+   [
+    75.25,
+    23.05
+   ],
+   [
+    77.0,
+    17.238
+   ],
+   [
+    78.25,
+    11.425
+   ],
+   [
+    79.0,
+    5.613
+   ],
+   [
+    79.25,
+    -0.2
+   ],
+   [
+    79.0,
+    -6.012
+   ],
+   [
+    78.25,
+    -11.825
+   ],
+   [
+    77.0,
+    -17.637
+   ],
+   [
+    75.25,
+    -23.45
+   ],
+   [
+    62.0,
+    -23.45
+   ],
+   [
+    62.0,
+    -18.7
+   ]
+  ]
+ },
+ "sample_parts": {
+  "F": [
+   "plate-98",
+   "spacer-9.5",
+   "hub-F-cylinder"
+  ],
+  "G": [
+   "plate-124",
+   "spacer-14.3",
+   "hub-G-cylinder"
+  ],
+  "H": [
+   "plate-98",
+   "spacer-9.5",
+   "hub-H-rim"
+  ],
+  "I": [
+   "plate-I-clamp",
+   "spacer-14.3",
+   "hub-I-ring",
+   "ring-I-inboard"
+  ]
+ }
+}
