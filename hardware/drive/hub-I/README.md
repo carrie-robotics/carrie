@@ -1,6 +1,6 @@
 # Drive wheel hub I
 
-The drive wheel hub for the RobStride 02 actuator and the 6.5 in hoverboard tire. It is a two-plate tire clamp: a flat plate outboard, a printed ring that carries the tire, and a flat ring inboard, held together by six long flat-head screws. The tire seat is 114 mm, set from seat test hoops on 2026-11-15, and both plates were re-sliced that day.
+The drive wheel hub for the RobStride 02 actuator and the 6.5 in hoverboard tire. It is a two-plate tire clamp: a flat plate outboard, a printed ring that carries the tire, and a flat ring inboard, held together by six long flat-head screws. The tire seat is 114 mm, set from seat test hoops on 2026-11-15.
 
 A PLA print of hub I carried a 221 lb rider on 2026-12-12. The PPA-CF print below is the next one.
 
@@ -10,8 +10,8 @@ A PLA print of hub I carried a 221 lb rider on 2026-12-12. The PPA-CF print belo
 
 | File | What it is |
 | --- | --- |
-| `hub-I-x1c-sliced.3mf` | Plate 1, sliced: ring, 122 mm clamp plate and 14.3 mm boss spacer. 9.0 h, 236 g. |
-| `hub-I-inboard-x1c-sliced.3mf` | Plate 2, sliced: the 122 mm inboard flat ring with six countersinks. 1.7 h, 45 g. |
+| `hub-I-x1c-sliced.3mf` | Plate 1, sliced: ring, 122 mm clamp plate and 14.3 mm boss spacer. 6.6 h, 186 g. |
+| `hub-I-inboard-x1c-sliced.3mf` | Plate 2, sliced: the 122 mm inboard flat ring with six countersinks. 1.1 h, 29 g. |
 | `hub-I-project.3mf`, `hub-I-inboard-project.3mf` | The same two plates unsliced, to change filament, plate type or a setting. |
 | `hub-I-ring.step` / `-print.stl` | Printed ring: 114 mm seat, 82.5 mm bore, 37 mm tall, six 4.3 mm bolt passages on a 100 mm circle. |
 | `plate-I-clamp.step` / `-print.stl` | Outboard flat plate, 122 mm, 6.35 mm thick. |
@@ -24,14 +24,13 @@ STEP files are solids in print orientation. STL files are already turned the way
 
 ## Printing
 
-- Printer: Bambu Lab X1 Carbon, hardened steel nozzle (0.4 mm in these slices, 0.6 mm as printed), Textured PEI plate.
-- Filament: PPA-CF, Bambu Studio preset `Bambu PPA-CF @BBL X1C`. Process `0.20mm Standard @BBL X1C`, 4 walls, 100 % infill, no supports, no brim.
-- Time and material are the slicer's estimates for these 0.4 mm slices (Bambu Studio 2.07).
+Sliced 2026-12-13 for the settings these parts are printed with.
+
+- Printer: Bambu Lab X1 Carbon, 0.6 mm hardened steel nozzle, Textured PEI plate. Printer preset `Bambu Lab X1 Carbon 0.6 nozzle`.
+- Filament: PPA-CF, preset `Bambu PPA-CF @BBL X1C 0.6 nozzle` (290 C nozzle, 100 C bed).
+- Process: `0.30mm Standard @BBL X1C 0.6 nozzle`, 0.30 mm layers, 4 walls, 25 % gyroid infill, no brim, no supports.
 - Holes print a little small: run a 4.3 mm drill through the M4 holes and a 4 mm drill through the three plain holes.
-
-## As printed
-
-The sliced `.3mf` files here are sliced for a 0.4 mm nozzle, 0.20 mm layers, 4 walls, 100 % zig-zag infill. That is not how the parts are printed. On 2026-12-13 the builder wrote: "btw i am printing them with 4 permiters, gyroid infill at 25% with a 0.6 nozzle (because ppa-cf)". So the as-printed settings are a 0.6 mm nozzle, 4 walls and 25 % gyroid infill. The times and grams in this README are for the 0.4 mm slices, not the as-printed settings. To print from these files, open the `-project.3mf`, change the nozzle, walls and infill, and slice again.
+- Time and material are the slicer's estimates (Bambu Studio 2.07).
 
 ## Hardware
 

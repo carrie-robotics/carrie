@@ -1,354 +1,76 @@
 {
  "mount-left": {
   "file": "mount-left-x1c-sliced.3mf",
+  "date": "2026-12-13",
   "gcode_md5_verified": true,
   "settings": {
-   "printer": "Bambu Lab X1 Carbon",
-   "nozzle_mm": 0.4,
-   "printer_nozzle": "hardened_steel",
-   "layer_height_mm": 0.2,
-   "filament": "Bambu PPA-CF @BBL X1C",
-   "process": "0.20mm Standard @BBL X1C",
+   "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+   "nozzle_mm": 0.6,
+   "layer_height_mm": 0.3,
+   "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+   "filament": "Bambu PPA-CF @BBL X1C 0.6 nozzle",
+   "filament_type": "PPA-CF",
    "nozzle_c": 290,
    "bed": "Textured PEI Plate",
    "bed_c": 100,
-   "walls": 5,
-   "infill": "40%",
+   "walls": 4,
+   "infill": "25%",
    "infill_pattern": "gyroid",
    "support": "off",
    "brim": "outer_only",
-   "brim_mm": 5.0,
-   "official_routines": 5
+   "brim_mm": 5.0
+  },
+  "official_routines": {
+   "machine_start_gcode": "375 literal lines all present",
+   "machine_end_gcode": "62 literal lines all present",
+   "change_filament_gcode": "61 literal lines all present",
+   "time_lapse_gcode": "17 literal lines all present"
   },
   "estimate": {
-   "hours": 5.9,
-   "grams": 142.41
+   "total": "4h 22m 53s",
+   "hours": 4.4,
+   "grams": 127.38
   },
-  "warnings": [],
+  "slicer_warnings": [],
   "support_paths_in_gcode": 0,
-  "feature_kinds_in_gcode": [
-   "Bottom surface",
-   "Bridge",
-   "Brim",
-   "Custom",
-   "Floating vertical shell",
-   "Gap infill",
-   "Inner wall",
-   "Internal solid infill",
-   "Outer wall",
-   "Sparse infill",
-   "Top surface"
-  ],
-  "layers": 162,
-  "parts": {
-   "motor-mount-left": {
-    "centre_on_bed": [
-     128.0,
-     128.0
-    ],
-    "half_size_printed": [
-     80.0,
-     40.0
-    ],
-    "half_size_cad": [
-     80.0,
-     40.0
-    ],
-    "top_printed": 32.4,
-    "height_cad": 32.4,
-    "bridge_layers": [
-     44,
-     46,
-     48,
-     61,
-     62,
-     67,
-     74,
-     105,
-     112,
-     114,
-     131,
-     158
-    ],
-    "overhang_wall_layers": 0
-   }
-  }
+  "layers": 108,
+  "top_mm": 32.4
  },
  "mount-right": {
   "file": "mount-right-x1c-sliced.3mf",
+  "date": "2026-12-13",
   "gcode_md5_verified": true,
   "settings": {
-   "printer": "Bambu Lab X1 Carbon",
-   "nozzle_mm": 0.4,
-   "printer_nozzle": "hardened_steel",
-   "layer_height_mm": 0.2,
-   "filament": "Bambu PPA-CF @BBL X1C",
-   "process": "0.20mm Standard @BBL X1C",
+   "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+   "nozzle_mm": 0.6,
+   "layer_height_mm": 0.3,
+   "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+   "filament": "Bambu PPA-CF @BBL X1C 0.6 nozzle",
+   "filament_type": "PPA-CF",
    "nozzle_c": 290,
    "bed": "Textured PEI Plate",
    "bed_c": 100,
-   "walls": 5,
-   "infill": "40%",
+   "walls": 4,
+   "infill": "25%",
    "infill_pattern": "gyroid",
    "support": "off",
    "brim": "outer_only",
-   "brim_mm": 5.0,
-   "official_routines": 5
+   "brim_mm": 5.0
+  },
+  "official_routines": {
+   "machine_start_gcode": "375 literal lines all present",
+   "machine_end_gcode": "62 literal lines all present",
+   "change_filament_gcode": "61 literal lines all present",
+   "time_lapse_gcode": "17 literal lines all present"
   },
   "estimate": {
-   "hours": 5.9,
-   "grams": 142.43
+   "total": "4h 22m 56s",
+   "hours": 4.4,
+   "grams": 127.37
   },
-  "warnings": [],
+  "slicer_warnings": [],
   "support_paths_in_gcode": 0,
-  "feature_kinds_in_gcode": [
-   "Bottom surface",
-   "Bridge",
-   "Brim",
-   "Custom",
-   "Floating vertical shell",
-   "Gap infill",
-   "Inner wall",
-   "Internal solid infill",
-   "Outer wall",
-   "Sparse infill",
-   "Top surface"
-  ],
-  "layers": 162,
-  "parts": {
-   "motor-mount-right": {
-    "centre_on_bed": [
-     128.0,
-     128.0
-    ],
-    "half_size_printed": [
-     80.0,
-     40.0
-    ],
-    "half_size_cad": [
-     80.0,
-     40.0
-    ],
-    "top_printed": 32.4,
-    "height_cad": 32.4,
-    "bridge_layers": [
-     44,
-     46,
-     48,
-     61,
-     62,
-     67,
-     74,
-     105,
-     112,
-     114,
-     131,
-     158
-    ],
-    "overhang_wall_layers": 0
-   }
-  }
- },
- "mount-coupons-2": {
-  "file": "mount-coupons-2-x1c-sliced.3mf",
-  "gcode_md5_verified": true,
-  "settings": {
-   "printer": "Bambu Lab X1 Carbon",
-   "nozzle_mm": 0.4,
-   "printer_nozzle": "hardened_steel",
-   "layer_height_mm": 0.2,
-   "filament": "Bambu PPA-CF @BBL X1C",
-   "process": "0.20mm Standard @BBL X1C",
-   "nozzle_c": 290,
-   "bed": "Textured PEI Plate",
-   "bed_c": 100,
-   "walls": 5,
-   "infill": "40%",
-   "infill_pattern": "gyroid",
-   "support": "off",
-   "brim": "no_brim",
-   "brim_mm": 0.0,
-   "official_routines": 5
-  },
-  "estimate": {
-   "hours": 0.7,
-   "grams": 14.17
-  },
-  "warnings": [],
-  "support_paths_in_gcode": 0,
-  "feature_kinds_in_gcode": [
-   "Bottom surface",
-   "Bridge",
-   "Custom",
-   "Floating vertical shell",
-   "Gap infill",
-   "Inner wall",
-   "Internal solid infill",
-   "Outer wall",
-   "Sparse infill",
-   "Top surface"
-  ],
-  "layers": 15,
-  "parts": {
-   "coupon-posts-2": {
-    "centre_on_bed": [
-     128.0,
-     60.0
-    ],
-    "half_size_printed": [
-     63.0,
-     12.5
-    ],
-    "half_size_cad": [
-     63.0,
-     12.5
-    ],
-    "top_printed": 3.0,
-    "height_cad": 3.0,
-    "bridge_layers": [
-     11
-    ],
-    "overhang_wall_layers": 0
-   },
-   "coupon-motor-2": {
-    "centre_on_bed": [
-     128.0,
-     150.0
-    ],
-    "half_size_printed": [
-     44.01,
-     44.0
-    ],
-    "half_size_cad": [
-     44.0,
-     44.0
-    ],
-    "top_printed": 2.4,
-    "height_cad": 2.4,
-    "bridge_layers": [
-     8
-    ],
-    "overhang_wall_layers": 0
-   }
-  }
- },
- "mount-coupon-3": {
-  "file": "mount-coupon-3-x1c-sliced.3mf",
-  "gcode_md5_verified": true,
-  "settings": {
-   "printer": "Bambu Lab X1 Carbon",
-   "nozzle_mm": 0.4,
-   "printer_nozzle": "hardened_steel",
-   "layer_height_mm": 0.2,
-   "filament": "Bambu PPA-CF @BBL X1C",
-   "process": "0.20mm Standard @BBL X1C",
-   "nozzle_c": 290,
-   "bed": "Textured PEI Plate",
-   "bed_c": 100,
-   "walls": 5,
-   "infill": "40%",
-   "infill_pattern": "gyroid",
-   "support": "off",
-   "brim": "no_brim",
-   "brim_mm": 0.0,
-   "official_routines": 5
-  },
-  "estimate": {
-   "hours": 0.5,
-   "grams": 9.43
-  },
-  "warnings": [],
-  "support_paths_in_gcode": 0,
-  "feature_kinds_in_gcode": [
-   "Bottom surface",
-   "Bridge",
-   "Custom",
-   "Floating vertical shell",
-   "Gap infill",
-   "Inner wall",
-   "Internal solid infill",
-   "Outer wall",
-   "Sparse infill",
-   "Top surface"
-  ],
-  "layers": 18,
-  "parts": {
-   "coupon-posts-3": {
-    "centre_on_bed": [
-     128.0,
-     128.0
-    ],
-    "half_size_printed": [
-     72.0,
-     14.0
-    ],
-    "half_size_cad": [
-     72.0,
-     14.0
-    ],
-    "top_printed": 3.6,
-    "height_cad": 3.6,
-    "bridge_layers": [
-     11
-    ],
-    "overhang_wall_layers": 0
-   }
-  },
-  "steps_printed_mm_lip_and_upper": {
-   "10": [
-    10.0,
-    10.0,
-    8.0,
-    8.0
-   ],
-   "11": [
-    11.0,
-    11.0,
-    9.0,
-    9.0
-   ],
-   "12": [
-    12.0,
-    12.0,
-    10.0,
-    10.0
-   ],
-   "13": [
-    13.0,
-    13.0,
-    11.0,
-    11.0
-   ],
-   "14": [
-    14.0,
-    14.0,
-    12.0,
-    12.0
-   ],
-   "15": [
-    15.0,
-    15.0,
-    13.0,
-    13.0
-   ],
-   "16": [
-    16.0,
-    16.0,
-    14.0,
-    14.0
-   ],
-   "17": [
-    17.0,
-    17.0,
-    15.0,
-    15.0
-   ],
-   "18": [
-    18.0,
-    18.0,
-    16.0,
-    16.0
-   ]
-  }
+  "layers": 108,
+  "top_mm": 32.4
  }
 }
