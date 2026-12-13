@@ -1,0 +1,76 @@
+{
+ "mount-left": {
+  "file": "mount-left-x1c-sliced.3mf",
+  "date": "2026-12-13",
+  "gcode_md5_verified": true,
+  "settings": {
+   "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+   "nozzle_mm": 0.6,
+   "layer_height_mm": 0.3,
+   "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+   "filament": "Bambu PPA-CF @BBL X1C 0.6 nozzle",
+   "filament_type": "PPA-CF",
+   "nozzle_c": 290,
+   "bed": "Textured PEI Plate",
+   "bed_c": 100,
+   "walls": 4,
+   "infill": "25%",
+   "infill_pattern": "gyroid",
+   "support": "off",
+   "brim": "outer_only",
+   "brim_mm": 5.0
+  },
+  "official_routines": {
+   "machine_start_gcode": "375 literal lines all present",
+   "machine_end_gcode": "62 literal lines all present",
+   "change_filament_gcode": "61 literal lines all present",
+   "time_lapse_gcode": "17 literal lines all present"
+  },
+  "estimate": {
+   "total": "4h 22m 53s",
+   "hours": 4.4,
+   "grams": 127.38
+  },
+  "slicer_warnings": [],
+  "support_paths_in_gcode": 0,
+  "layers": 108,
+  "top_mm": 32.4
+ },
+ "mount-right": {
+  "file": "mount-right-x1c-sliced.3mf",
+  "date": "2026-12-13",
+  "gcode_md5_verified": true,
+  "settings": {
+   "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+   "nozzle_mm": 0.6,
+   "layer_height_mm": 0.3,
+   "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+   "filament": "Bambu PPA-CF @BBL X1C 0.6 nozzle",
+   "filament_type": "PPA-CF",
+   "nozzle_c": 290,
+   "bed": "Textured PEI Plate",
+   "bed_c": 100,
+   "walls": 4,
+   "infill": "25%",
+   "infill_pattern": "gyroid",
+   "support": "off",
+   "brim": "outer_only",
+   "brim_mm": 5.0
+  },
+  "official_routines": {
+   "machine_start_gcode": "375 literal lines all present",
+   "machine_end_gcode": "62 literal lines all present",
+   "change_filament_gcode": "61 literal lines all present",
+   "time_lapse_gcode": "17 literal lines all present"
+  },
+  "estimate": {
+   "total": "4h 22m 56s",
+   "hours": 4.4,
+   "grams": 127.37
+  },
+  "slicer_warnings": [],
+  "support_paths_in_gcode": 0,
+  "layers": 108,
+  "top_mm": 32.4
+ }
+}
