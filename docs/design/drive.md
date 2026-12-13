@@ -1,3 +1,7 @@
+---
+slug: /drive
+---
+
 # Drive and test results
 
 Each front wheel turns directly on a RobStride RS02 output rated for
@@ -7,7 +11,7 @@ carries the wheel load without an extra support bearing.
 
 ## Hub I
 
-![Exploded hub showing the tire, printed seat and two clamping faces](../images/drive-corner-fasteners/hub-clamp.png)
+![Exploded hub showing the tire, printed seat and two clamping faces](../images/assembly/step-12.png)
 
 Six long M4 screws pull a flat inboard ring and an outboard plate together
 around a solid 6.5 inch hoverboard tire. Loosening the clamp releases the tire
@@ -23,7 +27,7 @@ without cutting a bond or replacing the printed seat.
   A second set of six M4 screws attaches the assembly to the output.
 
 See the [hub I models and print files](https://github.com/carrie-robotics/carrie/tree/main/hardware/drive/hub-I)
-and the [drive corner fasteners and assembly diagrams](https://github.com/carrie-robotics/carrie/blob/main/docs/drive-corner-fasteners.md).
+and the [assembly guide](../build/assembly.md) for the fasteners and the steps.
 
 ## Boreas mounts
 
@@ -53,7 +57,7 @@ Only the left RS02 was connected during the test.
 | Right drive | 33 | Reserved. Assignment and forward direction still need verification. |
 | B601-RS joints and gripper | 1–7 | Expected from the arm software. A scan of the arm alone is pending. |
 
-The [CAN ID plan](https://github.com/carrie-robotics/carrie/blob/main/docs/can-ids.md)
+The [CAN ID plan](../can-ids.md)
 keeps IDs 1–31 clear of the drive. The [device registry](https://github.com/carrie-robotics/carrie/blob/main/config/can_devices.yaml)
 still lists the left drive as planned. The bench test confirmed its assignment
 on 12 December.

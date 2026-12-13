@@ -1,5 +1,6 @@
 # ROS build artifacts
 build/
+!/docs/build/
 install/
 log/
 

@@ -31,6 +31,6 @@ Sliced 2026-12-13 for the settings these parts are printed with.
 
 ## Hardware
 
-See `docs/drive-corner-fasteners.md` for the screws and inserts each mount takes: the motor's M3 screws, and the M6 inserts in the towers for the screws from the base plate.
+See the [assembly guide](../../../docs/build/assembly.md) for the screws and inserts each mount takes: the motor's M3 screws, and the M6 inserts in the towers for the screws from the base plate.
 
 The scripts that generate and slice these files are not in the repo yet; they depend on tooling outside it.

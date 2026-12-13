@@ -1,3 +1,7 @@
+---
+slug: /base
+---
+
 # Base and electronics
 
 Carrie reuses the Boreas tub, aluminium top plate and two rear swivel casters.

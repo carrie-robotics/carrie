@@ -34,6 +34,6 @@ Sliced 2026-12-13 for the settings these parts are printed with.
 
 ## Hardware
 
-See `docs/drive-corner-fasteners.md`. In short: six M4 x 25 socket cap screws through plate and spacer into the actuator output, and six M4 x 55 flat-head screws (ISO 10642) from the inboard ring through the printed ring to M4 nuts on washers at the plate.
+See the [assembly guide](../../../docs/build/assembly.md). In short: six M4 x 25 socket cap screws through plate and spacer into the actuator output, and six M4 x 55 flat-head screws (ISO 10642) from the inboard ring through the printed ring to M4 nuts on washers at the plate.
 
 The scripts that generate and slice these files are not in the repo yet; they depend on tooling outside it.

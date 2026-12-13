@@ -1,3 +1,7 @@
+---
+slug: /spine
+---
+
 # Spine and arm
 
 **Option A** centres a fixed post on the drive axle. The post stands directly
@@ -25,6 +29,8 @@ The slot opening is nominally 8.2 mm. The actual profile, slot lip, T-nut fit
 and bar mass still need measurement. Two PLA checks come before the PPA-CF
 foot. A thin flange template checks the four holes and the axle alignment.
 A short socket ring checks the post fit and screw engagement.
+The [assembly guide](../build/assembly.md#spine-foot) has the steps and the
+[prints page](../build/prints.md) links the files.
 
 ## Right shoulder
 
