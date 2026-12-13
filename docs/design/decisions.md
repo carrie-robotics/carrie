@@ -1,3 +1,7 @@
+---
+slug: /decisions
+---
+
 # Decision log
 
 The dates below record the choices behind the [current prototype](README.md).

@@ -1,0 +1,67 @@
+{
+ "from": "../build_foot.py",
+ "parameters": {
+  "TEMPLATE_T": 1.8,
+  "RING_H": 20.0,
+  "RING_HOLE_Z": 10.0,
+  "HOLD": [
+   [
+    31.25,
+    52.5
+   ],
+   [
+    31.25,
+    -52.5
+   ],
+   [
+    -31.25,
+    52.5
+   ],
+   [
+    -31.25,
+    -52.5
+   ]
+  ],
+  "HOLD_D": 6.6,
+  "POST": [
+   80.0,
+   40.0
+  ],
+  "FIT": 0.25,
+  "WALL": 8.0,
+  "SLOT_X": [
+   -20.0,
+   20.0
+  ],
+  "SLOT_Y": [
+   0.0
+  ],
+  "CLAMP_D": 8.6,
+  "socket_inside": [
+   80.5,
+   40.5
+  ]
+ },
+ "parts": {
+  "hole-template": {
+   "what": "Carrie spine foot: hole template (PLA test)",
+   "size": [
+    180.0,
+    150.0
+   ],
+   "height": 1.8,
+   "volume_cm3": 42.1,
+   "print": "flat, as modelled; no supports"
+  },
+  "socket-ring": {
+   "what": "Carrie spine foot: socket fit ring (PLA test)",
+   "size": [
+    96.5,
+    56.5
+   ],
+   "height": 20.0,
+   "volume_cm3": 40.6,
+   "print": "flat, as modelled; no supports"
+  }
+ }
+}

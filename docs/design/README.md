@@ -27,6 +27,10 @@ will use one right arm, with room for a second arm later.
 | [Spine and arm](spine.md) | Fixed 1500 mm post, printed foot and a reBot Arm B601-RS on a 45° wedge |
 | [Mass and stability](stability.md) | 34.2 kg with one arm on bench power (est.). Full forward reach can tip the robot. |
 
+To build what exists so far, see the [assembly guide](../build/assembly.md),
+the [printed parts](../build/prints.md) and the
+[bill of materials](../build/bom.md).
+
 The longer-term goals include handling varied objects and folding laundry.
 The base needs to fit through doorways and cross rugs and thresholds. Stairs
 are outside the design scope. The [decision log](decisions.md) explains which

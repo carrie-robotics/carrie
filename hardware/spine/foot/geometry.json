@@ -1,0 +1,87 @@
+{
+ "frame": "x forward, y left, z up from the top plate, origin on the axle midpoint, mm",
+ "parameters": {
+  "POST": [
+   80.0,
+   40.0
+  ],
+  "SLOT_X": [
+   -20.0,
+   20.0
+  ],
+  "SLOT_Y": [
+   0.0
+  ],
+  "CLAMP_D": 8.6,
+  "FIT": 0.25,
+  "WALL": 8.0,
+  "SOCKET_H": 110.0,
+  "FLANGE": [
+   180.0,
+   150.0,
+   10.0
+  ],
+  "CORNER_R": 14.0,
+  "RIB_T": 8.0,
+  "RIB_RUN": 40.0,
+  "RIB_TOP": 104.0,
+  "CLAMP_Z": [
+   38.0,
+   88.0
+  ],
+  "HOLE_PITCH": [
+   62.5,
+   105.0
+  ],
+  "PATTERN_AT": [
+   0.0,
+   0.0
+  ],
+  "HOLD_D": 6.6,
+  "HOLD": [
+   [
+    31.25,
+    52.5
+   ],
+   [
+    31.25,
+    -52.5
+   ],
+   [
+    -31.25,
+    52.5
+   ],
+   [
+    -31.25,
+    -52.5
+   ]
+  ],
+  "WASHER_D": 12.5,
+  "NOTCH": 4.0,
+  "RING_D": 200.0
+ },
+ "estimates": {
+  "POST, SLOT_X, SLOT_Y, CLAMP_D": "drawn for a 40 x 80 mm profile with M8 T-nuts; matches the seller's drawing of the metric bar, which is not yet measured",
+  "FIT": "0.25 mm each side; the first print tells"
+ },
+ "parts": {
+  "spine-foot": {
+   "what": "Carrie spine foot (PPA-CF)",
+   "size": [
+    180.0,
+    150.0
+   ],
+   "height": 110.0,
+   "volume_cm3": 561.1,
+   "print": "flange down, as used; no supports"
+  }
+ },
+ "checks": {
+  "plate_holes_inside_ring": true,
+  "washer_clearance_min_mm": 2.75,
+  "rib_slope_from_bed_deg": 66.9,
+  "hold_lever_fore_aft_mm": 121.25,
+  "hold_lever_sideways_mm": 127.5,
+  "socket_depth_mm": 110.0
+ }
+}

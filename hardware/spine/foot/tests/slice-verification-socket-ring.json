@@ -1,0 +1,54 @@
+{
+ "file": "socket-ring-x1c-sliced.3mf",
+ "gcode_md5_verified": true,
+ "settings": {
+  "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+  "nozzle_mm": 0.6,
+  "nozzle_type": [
+   "hardened_steel",
+   "hardened_steel"
+  ],
+  "layer_height_mm": 0.3,
+  "first_layer_mm": 0.3,
+  "wall_loops": 4,
+  "infill": "25% gyroid",
+  "filament": "Bambu PLA Basic @BBL X1C 0.6 nozzle",
+  "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+  "bed": "Textured PEI Plate",
+  "nozzle_temp_c": "220",
+  "bed_temp_c": "55",
+  "brim_mm": 0.0,
+  "supports": false
+ },
+ "official_routines_checked": 7,
+ "layers": 67,
+ "top_printed_mm": 20.1,
+ "height_cad_mm": 20.0,
+ "half_size_printed_mm": [
+  48.25,
+  28.25
+ ],
+ "half_size_cad_mm": [
+  48.25,
+  28.25
+ ],
+ "print_time_s": 2574,
+ "print_time_h": 0.7,
+ "weight_g": 38.4,
+ "filament_m": 12.67,
+ "bridge_layers": 1,
+ "overhang_wall_layers": 2,
+ "features": {
+  "Custom": 2,
+  "Inner wall": 284,
+  "Outer wall": 273,
+  "Bottom surface": 1,
+  "Internal solid infill": 24,
+  "Sparse infill": 238,
+  "Floating vertical shell": 29,
+  "Top surface": 7,
+  "Overhang wall": 60,
+  "Bridge": 6,
+  "Gap infill": 1
+ }
+}

@@ -15,7 +15,7 @@ const config = {
       'classic',
       {
         docs: {
-          path: '../docs/design',
+          path: '../docs',
           routeBasePath: '/',
           sidebarPath: require.resolve('./sidebars.js'),
           breadcrumbs: false,
@@ -33,7 +33,8 @@ const config = {
       title: 'Carrie',
       items: [
         { type: 'docSidebar', sidebarId: 'design', label: 'Design', position: 'left' },
-        { href: repo + '/tree/main/hardware/drive', label: 'Hardware', position: 'right' },
+        { type: 'docSidebar', sidebarId: 'build', label: 'Build', position: 'left' },
+        { href: repo + '/tree/main/hardware', label: 'Hardware', position: 'right' },
         { href: repo, label: 'GitHub', position: 'right' },
       ],
     },

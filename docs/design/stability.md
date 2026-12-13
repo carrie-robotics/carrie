@@ -1,3 +1,7 @@
+---
+slug: /stability
+---
+
 # Mass and stability
 
 **The model predicts a forward tip at full extension with 1 kg in the hand,

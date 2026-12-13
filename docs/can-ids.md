@@ -73,7 +73,7 @@ What this does and does not establish:
 
 ## Changing a motor's ID
 
-The SDK ships `examples/change_motor_id.py` (local copy in `~/rs02-smoke`). It:
+The SDK ships `examples/change_motor_id.py`. It:
 
 1. Opens the bus without a handshake, with the motor registered at its old ID.
 2. Calls `bus.read_id(name)` to prove a motor answers at the old ID.

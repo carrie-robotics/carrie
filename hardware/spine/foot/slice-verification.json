@@ -1,0 +1,55 @@
+{
+ "file": "spine-foot-x1c-sliced.3mf",
+ "gcode_md5_verified": true,
+ "settings": {
+  "printer": "Bambu Lab X1 Carbon 0.6 nozzle",
+  "nozzle_mm": 0.6,
+  "nozzle_type": [
+   "hardened_steel",
+   "hardened_steel"
+  ],
+  "layer_height_mm": 0.3,
+  "first_layer_mm": 0.3,
+  "wall_loops": 4,
+  "infill": "25% gyroid",
+  "filament": "Bambu PPA-CF @BBL X1C 0.6 nozzle",
+  "process": "0.30mm Standard @BBL X1C 0.6 nozzle",
+  "bed": "Textured PEI Plate",
+  "nozzle_temp_c": "290",
+  "bed_temp_c": "100",
+  "brim_mm": 5.0,
+  "supports": false
+ },
+ "official_routines_checked": 7,
+ "layers": 367,
+ "top_printed_mm": 110.1,
+ "height_cad_mm": 110.0,
+ "half_size_printed_mm": [
+  90.0,
+  75.0
+ ],
+ "half_size_cad_mm": [
+  90.0,
+  75.0
+ ],
+ "print_time_s": 45032,
+ "print_time_h": 12.5,
+ "weight_g": 380.9,
+ "filament_m": 135.35,
+ "bridge_layers": 3,
+ "overhang_wall_layers": 4,
+ "features": {
+  "Custom": 2,
+  "Brim": 1,
+  "Outer wall": 1141,
+  "Inner wall": 1164,
+  "Bottom surface": 1,
+  "Internal solid infill": 46,
+  "Sparse infill": 755,
+  "Floating vertical shell": 85,
+  "Bridge": 16,
+  "Gap infill": 9,
+  "Top surface": 24,
+  "Overhang wall": 120
+ }
+}

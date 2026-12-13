@@ -1,6 +1,8 @@
 # Carrie documentation site
 
-Docusaurus reads [the design pages](../docs/design/README.md) directly. The
+Docusaurus reads the Markdown under [docs/](../docs) directly: the
+[design pages](../docs/design/README.md) and the build pages in
+[docs/build/](../docs/build/assembly.md). The
 explicit sidebar order is in [sidebars.js](sidebars.js). Add new pages there
 and link them by Markdown filename so the same links work on GitHub.
 
