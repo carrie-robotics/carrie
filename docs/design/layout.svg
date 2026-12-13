@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 438" role="img" aria-labelledby="title desc">
+  <title id="title">Carrie concept, right side</title>
+  <desc id="desc">The front faces left. The post sits over the front wheel. The camera is above the right arm, which hangs alongside the post. The rear caster is to the right.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#dce8eb"/>
+    </pattern>
+    <g id="joint">
+      <circle r="12" fill="#087c70"/>
+      <circle r="6" fill="#e1faf5"/>
+    </g>
+  </defs>
+  <rect width="700" height="438" fill="#f3f8fa"/>
+  <rect width="700" height="438" fill="url(#grid)"/>
+  <path d="M24 399H676" stroke="#8ca6b6" stroke-width="2"/>
+  <g stroke="#153246" stroke-linejoin="round" stroke-width="2" fill="#c1d4de">
+    <!-- Front drive, low deck and rear caster -->
+    <path d="M327 371H443V383H336Z"/>
+    <path d="M324 367H448V372H324Z" fill="#153246"/>
+    <path d="M430 373V381L438 389" fill="none" stroke-width="6"/>
+    <circle cx="438" cy="389" r="9" fill="#45647a"/>
+    <circle cx="438" cy="389" r="3" fill="white"/>
+    <circle cx="354" cy="381" r="17" fill="#153246"/>
+    <circle cx="354" cy="381" r="12" fill="#48cbb6"/>
+    <circle cx="354" cy="381" r="5"/>
+    <!-- Post, socket and camera -->
+    <rect x="345" y="39" width="18" height="327"/>
+    <path d="M350 40V350M358 40V350" stroke="#7396a7"/>
+    <path d="M333 366V362L342 354V342H366V354L375 362V366Z" fill="#32b6a4"/>
+    <path d="M341 365H367M345 349H363"/>
+    <path d="M344 65H334L328 61" fill="none" stroke-width="6"/>
+    <rect x="314" y="53" width="20" height="16" rx="3" fill="#087c70" transform="rotate(25 324 61)"/>
+    <path d="M313 59L308 62" stroke-width="6"/>
+    <path d="M307 62L270 80L291 106Z" stroke="none" fill="#30baa2" opacity=".18"/>
+    <!-- Proposed shoulder, links and open gripper -->
+    <path d="M343 105H365V142H343L321 128V116Z" fill="#32b6a4"/>
+    <path d="M321 126L306 192L320 256V277" fill="none" stroke-width="17"/>
+    <path d="M321 126L306 192L320 256V277" fill="none" stroke="#83e1cf" stroke-width="11"/>
+    <use href="#joint" x="321" y="126"/>
+    <use href="#joint" x="306" y="192"/>
+    <use href="#joint" x="320" y="256"/>
+    <rect x="309" y="274" width="22" height="12" rx="3" fill="#087c70"/>
+    <path d="M311 286L308 296L312 304M329 286L332 296L328 304" fill="none" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#53768a" stroke-width="1.5">
+    <path d="M313 54L289 35H50M306 192H50M335 381H50"/>
+    <path d="M365 124H650M363 237H650M368 351L398 321H650"/>
+    <path d="M354 320V412" stroke-dasharray="4 4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="20" font-weight="650" fill="#153246">
+    <text x="50" y="60">Front camera</text>
+    <text x="50" y="181">B601-RS arm</text>
+    <text x="50" y="370">RS02 drive</text>
+    <text x="431" y="113">Shoulder joint</text>
+    <text x="431" y="226">Fixed spine</text>
+    <text x="431" y="310">PPA-CF foot</text>
+    <g font-weight="500" font-size="18" fill="#00685e">
+      <text x="50" y="84">1520 mm high</text>
+      <text x="50" y="217">Hanging at rest</text>
+      <text x="431" y="149">1230 mm high</text>
+      <text x="431" y="262">1500 mm bar</text>
+      <text x="431" y="346">Four M6 holes</text>
+    </g>
+    <text x="50" y="425" font-size="15" letter-spacing="1.6">← FRONT</text>
+    <text x="650" y="425" text-anchor="end" font-size="15" letter-spacing="1.6">CONCEPT · RIGHT SIDE</text>
+  </g>
+</svg>
