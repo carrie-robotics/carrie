@@ -5,12 +5,12 @@ Option letters are local to each part.
 
 | Date | Decision and reason |
 | --- | --- |
-| 2026-10-14 | Start with one B601-RS arm and an RS02 differential drive so transport and grasping can be tested before adding a second arm. |
-| 2026-10-15 | Put the drives at the front and casters at the rear. This lets the base pivot near the work instead of turning about its geometric centre. |
+| 2026-10-14 | Start with one B601-RS arm and an RS02 differential drive. Leave the second arm for a later build. |
+| 2026-10-15 | Put the drives at the front and casters at the rear. The turning centre can be offset from the centre of the base. |
 | 2026-10-16 | Fit the right arm first on a 45° face. It can hang at rest and reach across the body. Require a tucked travel pose. |
 | 2026-10-16 | Limit payload by reach in software to keep the base narrow enough for doorways. Use a known block and two tables for the first delivery test. |
 | 2026-11-05 | Build the base first. Allocate space for the IQ-9075 and Mid-360 so compute and localization can run onboard. |
-| 2026-11-05 | Put the motor inside the wheel to keep the tire close to the base. |
+| 2026-11-05 | Put the motor inside the wheel, with the tire rotating around the motor body. |
 | 2026-11-06 | Leave only running clearance around the fixed motor body. Omitting a spare bearing seat leaves more room for a printable rim. |
 | 2026-11-07 | Allow countersinks in otherwise flat clamp parts. They keep the screw heads clear and preserve the option of using sheet metal. |
 | 2026-11-08 | Choose hub I. Its two flat faces clamp a replaceable solid tire without glue. |

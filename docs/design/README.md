@@ -39,8 +39,10 @@ choices keep the first build small.
 - **Power and sensing.** Where will the battery, lidar and computer fit without
   blocking the rocker, the arm or access to the motor cables?
 - **Arm.** Does the measured mounting pattern match the proposed shoulder plate?
-  Can the arm reach both table and tray, hang freely and tuck inside the base
-  footprint with the spine fixed?
+  Can the arm reach both the table and the tray? In the last clearance model,
+  the arm extended 60 mm ahead of the nose in both the hanging and folded
+  poses, outside the base footprint. Neither pose has been rechecked with
+  the current fixed spine.
 - **Limits.** How far can the arm extend under load? Weigh the assembled base
   and measure the load on the rear casters before setting software limits on
   reach and braking.
