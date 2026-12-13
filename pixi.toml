@@ -57,5 +57,9 @@ pip = "*"
 gdb = "*"
 valgrind = "*"
 
+[feature.docs.dependencies]
+nodejs = "22.*"
+
 [environments]
 default = ["dev"]
+docs = { features = ["docs"], no-default-feature = true }

@@ -1,0 +1,52 @@
+:root {
+  --ifm-color-primary: #006b63;
+  --ifm-color-primary-dark: #006059;
+  --ifm-color-primary-darker: #005b54;
+  --ifm-color-primary-darkest: #004b45;
+  --ifm-color-primary-light: #00766d;
+  --ifm-color-primary-lighter: #007b72;
+  --ifm-color-primary-lightest: #008b81;
+  --ifm-heading-color: #172e43;
+  --ifm-navbar-shadow: none;
+  --ifm-table-cell-padding: 0.6rem 0.8rem;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #73e2d1;
+  --ifm-color-primary-dark: #57dcc8;
+  --ifm-color-primary-darker: #49d9c3;
+  --ifm-color-primary-darkest: #28c8b1;
+  --ifm-color-primary-light: #8fe8da;
+  --ifm-color-primary-lighter: #9debe0;
+  --ifm-color-primary-lightest: #c7f4ed;
+  --ifm-heading-color: #edf7ff;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+.markdown a:not(.hash-link) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.markdown h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  letter-spacing: -0.035em;
+}
+
+.markdown h2 {
+  font-size: 1.5rem;
+}
+
+.markdown table {
+  font-size: 0.94rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown img {
+  display: block;
+  margin-inline: auto;
+  border-radius: 0.6rem;
+}
