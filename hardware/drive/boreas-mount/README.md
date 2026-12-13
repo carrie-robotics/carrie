@@ -21,10 +21,14 @@ The mounts that hold each RobStride 02 drive motor to the Boreas base plate. Thi
 
 ## Printing
 
-- Printer: Bambu Lab X1 Carbon, 0.4 mm hardened steel nozzle, Textured PEI plate.
+- Printer: Bambu Lab X1 Carbon, hardened steel nozzle (0.4 mm in these slices, 0.6 mm as printed), Textured PEI plate.
 - Filament: PPA-CF, Bambu Studio preset `Bambu PPA-CF @BBL X1C`. Process `0.20mm Standard @BBL X1C`, 5 walls, 40 % gyroid infill, 5 mm outer brim (trim it off), no supports.
 - The mount lies with its panel's outer face on the bed. Every bore that lies flat has a 45 degree roof, so nothing prints over air.
-- Time and material are the slicer's estimates.
+- Time and material are the slicer's estimates for these 0.4 mm slices.
+
+## As printed
+
+The sliced `.3mf` files here are sliced for a 0.4 mm nozzle, 0.20 mm layers, 5 walls, 40 % gyroid infill. That is not how the parts are printed. On 2026-12-13 the builder wrote: "btw i am printing them with 4 permiters, gyroid infill at 25% with a 0.6 nozzle (because ppa-cf)". So the as-printed settings are a 0.6 mm nozzle, 4 walls and 25 % gyroid infill. The times and grams in this README are for the 0.4 mm slices, not the as-printed settings. To print from these files, open the `-project.3mf`, change the nozzle, walls and infill, and slice again.
 
 ## Hardware
 

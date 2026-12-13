@@ -24,10 +24,14 @@ STEP files are solids in print orientation. STL files are already turned the way
 
 ## Printing
 
-- Printer: Bambu Lab X1 Carbon, 0.4 mm hardened steel nozzle, Textured PEI plate.
+- Printer: Bambu Lab X1 Carbon, hardened steel nozzle (0.4 mm in these slices, 0.6 mm as printed), Textured PEI plate.
 - Filament: PPA-CF, Bambu Studio preset `Bambu PPA-CF @BBL X1C`. Process `0.20mm Standard @BBL X1C`, 4 walls, 100 % infill, no supports, no brim.
-- Time and material are the slicer's estimates (Bambu Studio 2.07).
+- Time and material are the slicer's estimates for these 0.4 mm slices (Bambu Studio 2.07).
 - Holes print a little small: run a 4.3 mm drill through the M4 holes and a 4 mm drill through the three plain holes.
+
+## As printed
+
+The sliced `.3mf` files here are sliced for a 0.4 mm nozzle, 0.20 mm layers, 4 walls, 100 % zig-zag infill. That is not how the parts are printed. On 2026-12-13 the builder wrote: "btw i am printing them with 4 permiters, gyroid infill at 25% with a 0.6 nozzle (because ppa-cf)". So the as-printed settings are a 0.6 mm nozzle, 4 walls and 25 % gyroid infill. The times and grams in this README are for the 0.4 mm slices, not the as-printed settings. To print from these files, open the `-project.3mf`, change the nozzle, walls and infill, and slice again.
 
 ## Hardware
 
