@@ -34,19 +34,25 @@ reserved_ranges:
   other_joints: [50, 79]    # RESERVED, no devices defined yet
   unassigned: [80, 126]     # RESERVED, do not use without updating the doc
 
+# forward_sign is the sign of the motor velocity command that drives the chassis
+# forward: 1 or -1. To measure it, command a slow positive velocity and watch
+# the wheel from outside the robot, facing the hub. Forward is clockwise on the
+# right side and counterclockwise on the left. Then confirm it on the floor.
 devices:
   - name: drive_left
     can_id: 32              # 0x20
     model: rs-02            # RobStride RS02, SDK model string
     bus: can0
     role: left drive wheel
-    status: planned         # one RS02 is on the bench at ID 127, not yet renumbered
+    status: assigned        # 2026-12-12, ID kept after a power cycle
+    forward_sign: -1        # confirmed on the floor 2026-12-12
 
   - name: drive_right
     can_id: 33              # 0x21
     model: rs-02
     bus: can0
     role: right drive wheel
-    status: planned
+    status: assigned        # 2026-12-20, ID kept after a power cycle
+    forward_sign: 1         # free spin 2026-12-20, STILL TO BE CONFIRMED on the floor
 
   # Add lift, torso and other joint motors here, inside their reserved range.
