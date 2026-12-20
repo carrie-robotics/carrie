@@ -54,13 +54,12 @@ Only the left RS02 was connected during the test.
 | Device | Decimal ID | Evidence |
 | --- | ---: | --- |
 | Left drive | 32 | Changed from 127 and verified after power cycling. Negative motor velocity drives the chassis forward. |
-| Right drive | 33 | Reserved. Assignment and forward direction still need verification. |
+| Right drive | 33 | Changed from 127 and verified after power cycling on 20 December. Positive motor velocity is forward, from a free spin. Floor confirmation is pending. |
 | B601-RS joints and gripper | 1–7 | Expected from the arm software. A scan of the arm alone is pending. |
 
 The [CAN ID plan](../can-ids.md)
 keeps IDs 1–31 clear of the drive. The [device registry](https://github.com/carrie-robotics/carrie/blob/main/config/can_devices.yaml)
-still lists the left drive as planned. The bench test confirmed its assignment
-on 12 December.
+lists both drives as assigned and records each forward direction as `forward_sign`.
 
 ## Left drive smoke test · 12 December 2026
 
@@ -81,6 +80,6 @@ rotation, so they say little about chassis positioning. The heaviest starts
 exceeded the motor's continuous current rating of 7 A. These short runs
 establish no payload or endurance rating for Carrie.
 
-The second motor has been ordered. The PPA-CF wheel print and two-wheel floor
+The second motor has arrived and has its ID. The PPA-CF wheel print and two-wheel floor
 test are pending. The RS02 output bearing's allowable moment is still unknown.
 The planned 30 N·m static bending test and one-hour bump test remain open.

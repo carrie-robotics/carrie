@@ -26,11 +26,11 @@ use an ID the arm uses.
 ## RobStride facts the plan rests on
 
 - A RobStride motor's `CAN_ID` parameter takes 0 to 127 (RS02 manual, parameter table).
-- The RS02 on the bench answered a scan at ID 127 on 2026-12-12. A motor left at 127
+- Both drive RS02s arrived at ID 127 (scanned 2026-12-12 and 2026-12-20). A motor left at 127
   will collide with the next new motor plugged in, so every motor is renumbered
   before it joins the robot.
 - RobStride's documents disagree on the default (the manual's parameter table says 1,
-  the SDK comments say 1 "for most" actuators, our motor was 127). Scan a new motor
+  the SDK comments say 1 "for most" actuators, both of ours were 127). Scan a new motor
   alone on the bus. Do not assume.
 - The private protocol uses 29-bit extended frames. The low byte of the frame ID is
   the destination, and the host puts its own ID in the next byte. The Python SDK
@@ -83,7 +83,7 @@ The SDK ships `examples/change_motor_id.py`. It:
    does not, it checks the old ID and tells you which state the motor is in.
 5. Disconnects without touching torque.
 
-To use it, edit the constants at the top of the script. For the bench motor:
+To use it, edit the constants at the top of the script. For a new drive motor:
 
 ```python
 CHANNEL = "can0"
@@ -102,5 +102,7 @@ Rules:
 - Afterwards, scan the bus and check that only the new ID answers. Then label the
   motor with its ID and set `status` in `config/can_devices.yaml`.
 
-Which physical motor becomes `drive_left` is decided when the motors are mounted.
-The config only fixes that left is 32 and right is 33.
+Both drive motors are assigned: left is 32 (2026-12-12) and right is 33 (2026-12-20).
+Each kept its ID after a power cycle. `forward_sign` in the config records which sign
+of motor velocity drives the chassis forward: -1 on the left, confirmed on the floor,
+and 1 on the right, from a free spin and still to be confirmed on the floor.
