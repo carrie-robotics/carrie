@@ -104,5 +104,5 @@ Rules:
 
 Both drive motors are assigned: left is 32 (2026-12-12) and right is 33 (2026-12-20).
 Each kept its ID after a power cycle. `forward_sign` in the config records which sign
-of motor velocity drives the chassis forward: -1 on the left, confirmed on the floor,
-and 1 on the right, from a free spin and still to be confirmed on the floor.
+of motor velocity drives the chassis forward: -1 on the left and 1 on the right,
+both confirmed on the floor.

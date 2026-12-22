@@ -53,6 +53,6 @@ devices:
     bus: can0
     role: right drive wheel
     status: assigned        # 2026-12-20, ID kept after a power cycle
-    forward_sign: 1         # free spin 2026-12-20, STILL TO BE CONFIRMED on the floor
+    forward_sign: 1         # confirmed on the floor 2026-12-22
 
   # Add lift, torso and other joint motors here, inside their reserved range.
