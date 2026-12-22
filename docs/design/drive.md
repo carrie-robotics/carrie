@@ -54,7 +54,7 @@ Only the left RS02 was connected during the test.
 | Device | Decimal ID | Evidence |
 | --- | ---: | --- |
 | Left drive | 32 | Changed from 127 and verified after power cycling. Negative motor velocity drives the chassis forward. |
-| Right drive | 33 | Changed from 127 and verified after power cycling on 20 December. Positive motor velocity is forward, from a free spin. Floor confirmation is pending. |
+| Right drive | 33 | Changed from 127 and verified after power cycling on 20 December. Positive motor velocity drives the chassis forward. |
 | B601-RS joints and gripper | 1–7 | Expected from the arm software. A scan of the arm alone is pending. |
 
 The [CAN ID plan](../can-ids.md)
